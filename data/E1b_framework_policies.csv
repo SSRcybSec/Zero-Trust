@@ -1,0 +1,10 @@
+segment,role,operation,mean_ms,sd_ms
+FR,FA,keygen,9.895,0.545
+FR,FA,header_seal,33.076,2.607
+FR,FA,header_open,170.838,6.607
+APR,SA,keygen,11.687,0.751
+APR,SA,header_seal,29.353,0.816
+APR,SA,header_open,168.257,3.799
+AUD,IA,keygen,9.741,0.305
+AUD,IA,header_seal,17.108,0.586
+AUD,IA,header_open,132.877,4.074

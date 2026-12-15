@@ -1,0 +1,6 @@
+entries,append_per_s,incl_proof_bytes_max,incl_verify_median_us,cons_proof_bytes_max,cons_verify_median_us
+1000,412843,320,10.33,352,13.98
+10000,414043,448,14.18,480,11.29
+100000,721808,544,9.06,576,12.21
+1000000,707358,640,11.03,672,14.31
+4000000,647854,704,13.13,736,16.96

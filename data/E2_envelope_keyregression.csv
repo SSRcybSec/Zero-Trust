@@ -1,0 +1,12 @@
+item,operation,median,unit
+record_256B,seal,3.81,us
+record_1024B,seal,3.99,us
+record_4096B,seal,4.35,us
+record_256B,open,2.91,us
+record_1024B,open,3.0,us
+record_4096B,open,3.34,us
+key_regression_1_steps,derive,0.0005,ms
+key_regression_96_steps,derive,0.0268,ms
+key_regression_672_steps,derive,0.1915,ms
+key_regression_2880_steps,derive,1.1039,ms
+key_regression_35040_steps,derive,10.2839,ms

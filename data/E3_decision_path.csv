@@ -1,0 +1,7 @@
+component,median_ms,p95_ms,n
+risk_score,0.004,0.0067,300
+token_sign,0.0292,0.0391,300
+token_verify_and_checks,0.0759,0.0883,300
+keygen_SA,11.7144,17.1472,20
+sth_sign,0.024,0.0291,500
+sth_verify,0.0703,0.084,500
