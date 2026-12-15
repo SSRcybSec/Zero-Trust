@@ -1,0 +1,15 @@
+table,item,baseline_IAM,proposed_ZTA,unit
+detection,Credential theft,67.2,89.3,%
+detection,Insider threat,61.5,85.6,%
+detection,Data tampering,82.3,94.2,%
+detection,API abuse,66.8,88.7,%
+detection,Lateral movement,59.4,87.4,%
+latency,Ledger query,45,52,ms
+latency,Transaction posting,78,89,ms
+latency,User authentication,120,145,ms
+latency,Report generation,210,240,ms
+sox_coverage,Access control (Section 404),,98,%
+sox_coverage,Change management,,95,%
+sox_coverage,Data integrity,,99,%
+sox_coverage,Audit trail,,100,%
+sox_coverage,Segregation of duties,,96,%
