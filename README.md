@@ -1,6 +1,6 @@
 # Risk-Adaptive, Cryptographically Enforced Zero Trust Architecture for Cloud Financial Ledgers — Testbed and Data
 
-This repository holds the code and data behind the article:
+This repository holds the code and data used in the article:
 
 > *A Risk-Adaptive, Cryptographically Enforced Zero Trust Architecture for Cloud Financial Ledgers with Continuous Integrity Verification and Compliance Traceability.* Submitted to MDPI *Future Internet*, 2026.
 
