@@ -1,0 +1,2 @@
+cryptography>=50.0
+charm-crypto-framework==0.62
